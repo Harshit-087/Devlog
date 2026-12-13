@@ -21,7 +21,7 @@ import { Redis } from 'ioredis'
 
 const redis = new Redis(
   process.env.REDIS_URL,
- {
+ {  keyPrefix: 'projB:',
   maxRetriesPerRequest: null, // This prevents the specific error you saw
   connectTimeout: 10000,      // Give it 10 seconds to connect
   tls: {
